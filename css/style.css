@@ -1,0 +1,287 @@
+
+/* =================================
+   STUDENT RECIPE HUB
+   Main Website Design
+================================= */
+
+/* General Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf9f4;
+    color: #333333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation Bar */
+
+header {
+    background-color: #ffffff;
+    padding: 18px 7%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #315c43;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #333333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #67966c;
+}
+
+/* Buttons */
+
+button,
+.main-button {
+    background-color: #315c43;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+button:hover,
+.main-button:hover {
+    background-color: #244532;
+    transform: translateY(-2px);
+}
+
+#menuBtn {
+    display: none;
+}
+
+/* Homepage Welcome Section */
+
+.hero {
+    min-height: 450px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #e6efdf, #f8f3e7);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #527b53;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #244532;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Featured Section */
+
+.featured-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.featured-section h2,
+.why-section h2 {
+    color: #315c43;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.featured-section > p {
+    margin-bottom: 35px;
+}
+
+/* Category Cards */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.category-card {
+    background-color: white;
+    padding: 35px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.category-card h3 {
+    color: #315c43;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* Why Choose Us */
+
+.why-section {
+    background-color: #edf3e9;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.why-section ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.why-section li {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #244532;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: #d9e9d3;
+    text-decoration: underline;
+}
+
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #1d2821;
+    color: #eeeeee;
+}
+
+body.dark-mode header,
+body.dark-mode .category-card {
+    background-color: #293a2f;
+}
+
+body.dark-mode .nav-links a {
+    color: white;
+}
+
+body.dark-mode .logo,
+body.dark-mode .featured-section h2,
+body.dark-mode .why-section h2,
+body.dark-mode .category-card h3 {
+    color: #b8d6b3;
+}
+
+body.dark-mode .hero {
+    background: linear-gradient(120deg, #293a2f, #344b38);
+}
+
+body.dark-mode .hero h1 {
+    color: #c6dfbd;
+}
+
+body.dark-mode .why-section {
+    background-color: #293a2f;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    #menuBtn {
+        display: inline-block;
+    }
+
+    .hero {
+        padding: 65px 7%;
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-section h2,
+    .why-section h2 {
+        font-size: 26px;
+    }
+}
