@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recipes | Student Recipe Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                Student Recipe Hub
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="recipes.html">Recipes</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+
+            <button id="darkModeBtn" type="button">Dark Mode</button>
+            <button id="menuBtn" type="button">☰</button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Recipe Heading -->
+        <section class="recipe-heading">
+
+            <p class="tagline">COOK SMART, EAT WELL</p>
+
+            <h1>Explore Our Recipes</h1>
+
+            <p>
+                Discover delicious and affordable meals
+                specially selected for students.
+            </p>
+
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="recipe-controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for a recipe..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="breakfast">Breakfast</option>
+                <option value="lunch">Lunch</option>
+                <option value="snacks">Snacks</option>
+            </select>
+
+        </section>
+
+        <!-- Recipe Cards -->
+        <section class="recipe-container" id="recipeContainer">
+
+            <article class="recipe-card" data-category="breakfast">
+
+                <img
+                    src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600"
+                    alt="Chicken sandwich"
+                >
+
+                <div class="recipe-info">
+
+                    <span class="category-label">Breakfast</span>
+
+                    <h2>Chicken Sandwich</h2>
+
+                    <p>Quick and tasty sandwich for busy students.</p>
+
+                    <p><strong>Time:</strong> 15 minutes</p>
+
+                    <p><strong>Price:</strong> Rs. 250</p>
+
+                    <button type="button" class="view-recipe">
+                        View Recipe
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="recipe-card" data-category="breakfast">
+
+                <img
+                    src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600"
+                    alt="Masala omelette"
+                >
+
+                <div class="recipe-info">
+
+                    <span class="category-label">Breakfast</span>
+
+                    <h2>Masala Omelette</h2>
+
+                    <p>A simple egg recipe with spices and vegetables.</p>
+
+                    <p><strong>Time:</strong> 10 minutes</p>
+
+                    <p><strong>Price:</strong> Rs. 150</p>
+
+                    <button type="button" class="view-recipe">
+                        View Recipe
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="recipe-card" data-category="lunch">
+
+                <img
+                    src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
+                    alt="Chicken pasta"
+                >
+
+                <div class="recipe-info">
+
+                    <span class="category-label">Lunch</span>
+
+                    <h2>Chicken Pasta</h2>
+
+                    <p>Creamy and delicious pasta for lunch.</p>
+
+                    <p><strong>Time:</strong> 25 minutes</p>
+
+                    <p><strong>Price:</strong> Rs. 350</p>
+
+                    <button type="button" class="view-recipe">
+                        View Recipe
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="recipe-card" data-category="lunch">
+
+                <img
+                    src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+                    alt="Vegetable fried rice"
+                >
+
+                <div class="recipe-info">
+
+                    <span class="category-label">Lunch</span>
+
+                    <h2>Vegetable Fried Rice</h2>
+
+                    <p>Easy homemade rice with fresh vegetables.</p>
+
+                    <p><strong>Time:</strong> 20 minutes</p>
+
+                    <p><strong>Price:</strong> Rs. 200</p>
+
+                    <button type="button" class="view-recipe">
+                        View Recipe
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="recipe-card" data-category="snacks">
+
+                <img
+                    src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=600"
+                    alt="Pancakes"
+                >
+
+                <div class="recipe-info">
+
+                    <span class="category-label">Snacks</span>
+
+                    <h2>Pancakes</h2>
+
+                    <p>Soft and fluffy pancakes for a sweet break.</p>
+
+                    <p><strong>Time:</strong> 15 minutes</p>
+
+                    <p><strong>Price:</strong> Rs. 180</p>
+
+                    <button type="button" class="view-recipe">
+                        View Recipe
+                    </button>
+
+                </div>
+
+            </article>
+
+            <article class="recipe-card" data-category="snacks">
+
+                <img
+                    src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600"
+                    alt="French fries"
+                >
+
+                <div class="recipe-info">
+
+                    <span class="category-label">Snacks</span>
+
+                    <h2>French Fries</h2>
+
+                    <p>Crispy potato fries with simple seasoning.</p>
+
+                    <p><strong>Time:</strong> 20 minutes</p>
+
+                    <p><strong>Price:</strong> Rs. 150</p>
+
+                    <button type="button" class="view-recipe">
+                        View Recipe
+                    </button>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 Student Recipe Hub. All rights reserved.</p>
+
+        <p>Made for students who love good food!</p>
+
+        <a href="index.html">Back to Home</a>
+
+    </footer>
+
+</body>
+</html>

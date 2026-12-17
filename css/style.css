@@ -285,3 +285,138 @@ body.dark-mode .why-section {
         font-size: 26px;
     }
 }
+
+/* =================================
+   RECIPES PAGE DESIGN
+================================= */
+
+.recipe-heading {
+    text-align: center;
+    padding: 65px 20px 35px;
+    background-color: #edf3e9;
+}
+
+.recipe-heading h1 {
+    font-size: 40px;
+    color: #244532;
+    margin: 10px 0;
+}
+
+.recipe-heading p {
+    margin-bottom: 10px;
+}
+
+/* Search and Category Filter */
+
+.recipe-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 35px 20px;
+    flex-wrap: wrap;
+}
+
+.recipe-controls input,
+.recipe-controls select {
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    font-size: 15px;
+    width: 280px;
+    background-color: white;
+}
+
+/* Recipe Cards Layout */
+
+.recipe-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 8% 70px;
+}
+
+.recipe-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.recipe-info {
+    padding: 20px;
+}
+
+.category-label {
+    color: #527b53;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.recipe-info h2 {
+    color: #315c43;
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.recipe-info p {
+    margin: 8px 0;
+}
+
+.view-recipe {
+    margin-top: 12px;
+}
+
+/* Dark Mode */
+
+body.dark-mode .recipe-heading {
+    background-color: #293a2f;
+}
+
+body.dark-mode .recipe-heading h1 {
+    color: #c6dfbd;
+}
+
+body.dark-mode .recipe-card {
+    background-color: #293a2f;
+}
+
+body.dark-mode .recipe-info h2 {
+    color: #b8d6b3;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+
+    .recipe-heading h1 {
+        font-size: 30px;
+    }
+
+    .recipe-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .recipe-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .recipe-controls input,
+    .recipe-controls select {
+        width: 100%;
+        max-width: 350px;
+    }
+}
