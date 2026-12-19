@@ -440,3 +440,15 @@ body.dark-mode .recipe-info h2 {
         text-decoration: none;
     }
 }
+/* Mobile Recipe Layout */
+@media (max-width: 600px) {
+    .recipe-container {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .recipe-container img {
+        width: 100%;
+        height: auto;
+    }
+}
