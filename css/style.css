@@ -420,3 +420,23 @@ body.dark-mode .recipe-info h2 {
         max-width: 350px;
     }
 }
+
+/* Print Recipe Styling */
+@media print {
+    nav,
+    footer,
+    button[onclick="window.print()"] {
+        display: none;
+    }
+
+    body {
+        background: white;
+        color: black;
+        font-size: 12pt;
+    }
+
+    a {
+        color: black;
+        text-decoration: none;
+    }
+}
