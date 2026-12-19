@@ -452,3 +452,12 @@ body.dark-mode .recipe-info h2 {
         height: auto;
     }
 }
+/* Keyboard Accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
